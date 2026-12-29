@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · IMA GTA poultry",
+  "hosts": [
+    "www.ima.mg.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_ima_gta_poultry",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_IMA_GTA_POULTRY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
